@@ -88,4 +88,6 @@ Open `http://localhost:5173`. Vite runs the frontend and Cloudflare Worker toget
 
 ## Credits and license
 
+Built by [Reinhard Zach](https://mrza.ch) as a personal project.
+
 Code is [MIT licensed](LICENSE). Sample photos are from Wikimedia Commons and retain their own licenses; see [image credits](public/samples/CREDITS.md), also available in the app.
